@@ -10,8 +10,6 @@
 
 <p align="center">
   <a href="https://github.com/Abishek040/Mr-ARES/releases/download/v1.0.0/Mr.ARES.apk">Download Android App</a>
-  ·
-  <a href="https://github.com/Abishek040/Mr-ARES">GitHub Repository</a>
 </p>
 
 ---
@@ -40,21 +38,30 @@ The project is designed as a buildable hardware/software reference. This reposit
 
 ## 2. Project Gallery
 
-The images below are included in the `images/` directory.
+The project gallery is organized into separate sections for the physical prototype, device display, Android application and hardware connections. All images are available in the `images/` directory.
 
-| Image | Description |
-|---|---|
-| `images/prototype.png` | MR. ARES physical prototype |
-| `images/screen.png` | TFT interface screens |
-| `images/app.png` | Android companion app screens |
-| `images/circuit.jpeg` | Circuit connection reference |
+### 2.1 Physical Prototype
 
 <p align="center">
-  <img src="images/screen.png" alt="MR. ARES TFT screens" width="850">
+  <img src="images/prototype.png" alt="MR. ARES physical ESP32 desk companion prototype" width="750">
 </p>
 
+### 2.2 Device UI
+
 <p align="center">
-  <img src="images/app.png" alt="MR. ARES Android application screens" width="320">
+  <img src="images/screen.png" alt="MR. ARES TFT display interface showing the About menu, main menu, calendar and home screen" width="900">
+</p>
+
+### 2.3 App Interface
+
+<p align="center">
+  <img src="images/app.png" alt="MR. ARES Android companion application showing Home, Connect, Events and About screens" width="750">
+</p>
+
+### 2.4 Hardware Connections
+
+<p align="center">
+  <img src="images/circuit.jpeg" alt="MR. ARES ESP32, TFT display, buttons and buzzer circuit connection reference" width="750">
 </p>
 
 ## 3. Hardware Required
